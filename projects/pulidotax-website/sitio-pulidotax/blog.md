@@ -12,6 +12,9 @@ Los artículos de este blog son informativos y no constituyen asesoría fiscal o
 
 ## Artículos (más recientes primero)
 
+- **[Nómina] 30 de noviembre, 2026 — Formulario W-2 de sus empleados: el plazo es el 1 de febrero de 2027.** Si pagó salarios a empleados en 2026, enero es el mes de los Formularios W-2 y W-3. Prepararse en diciembre evita errores y multas por presentación tardía.
+   Leer: https://pulidotax.com/formulario-w2-plazo-1-febrero-2027.html
+
 - **[Impuestos personales] 23 de noviembre, 2026 — Cometió un error en su declaración: cómo corregirla con el Formulario 1040-X.** Cuándo hay que enmendar una declaración, el plazo de 3 años, cómo se presenta, cuánto tarda y cómo darle seguimiento.
    Leer: https://pulidotax.com/corregir-declaracion-1040-x.html
 

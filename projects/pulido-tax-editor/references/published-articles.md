@@ -8,6 +8,17 @@ Note: all 18 articles below were written and published before this skill was ins
 
 ## Existing articles
 
+### 2026-11-30
+**Title ES:** Formulario W-2 de sus empleados: el plazo es el 1 de febrero de 2027
+**Title EN:**
+**Category:** Payroll
+**Primary topic:** Evergreen/year-end: Forms W-2 and W-3 for 2026 wages — due Feb 1, 2027 (Jan 31 is a Sunday) for employees and SSA, e-file required at 10+ information returns, extensions not automatic, year-end checklist
+**Primary keyword:** formulario W-2 plazo 2027
+**Main official source:** IRS About Form W-2; IRS About Form W-3; IRS Employment tax due dates; IRS General Instructions for Forms W-2 and W-3 (2026)
+**Reason selected:** No urgent news verified; timely year-end payroll topic not previously covered (distinct from the 1099-NEC and W-9 articles)
+**URL:** https://pulidotax.com/formulario-w2-plazo-1-febrero-2027.html
+**Status:** Published
+
 ### 2026-11-23
 **Title ES:** Cometió un error en su declaración: cómo corregirla con el Formulario 1040-X
 **Title EN:**
