@@ -12,6 +12,9 @@ Los artículos de este blog son informativos y no constituyen asesoría fiscal o
 
 ## Artículos (más recientes primero)
 
+- **[Cambios del IRS] 7 de diciembre, 2026 — Crédito por Ingreso del Trabajo (EITC): el IRS ya publicó los montos de 2027.** El IRS anunció los nuevos montos del EITC para 2027, pero la declaración que presentará en 2027 usa los de 2026. Le explicamos la diferencia y las reglas básicas.
+   Leer: https://pulidotax.com/credito-ingreso-trabajo-eitc-2027.html
+
 - **[Nómina] 30 de noviembre, 2026 — Formulario W-2 de sus empleados: el plazo es el 1 de febrero de 2027.** Si pagó salarios a empleados en 2026, enero es el mes de los Formularios W-2 y W-3. Prepararse en diciembre evita errores y multas por presentación tardía.
    Leer: https://pulidotax.com/formulario-w2-plazo-1-febrero-2027.html
 

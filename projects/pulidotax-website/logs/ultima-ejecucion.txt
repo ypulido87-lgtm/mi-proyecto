@@ -1,21 +1,21 @@
-Fecha y hora: 2026-11-30 09:27 — publicar_articulo.py (tarea articulo-semanal-blog-pulidotax)
+Fecha y hora: 2026-12-07 09:14 — publicar_articulo.py (tarea articulo-semanal-blog-pulidotax)
 Resultado: PUBLICADO
-Artículo: "Formulario W-2 de sus empleados: el plazo es el 1 de febrero de 2027"
-URL: https://pulidotax.com/formulario-w2-plazo-1-febrero-2027.html (HTTP 200 en vivo; en sitemap; tarjeta en blog.html)
+Artículo: "Crédito por Ingreso del Trabajo (EITC): el IRS ya publicó los montos de 2027"
+URL: https://pulidotax.com/credito-ingreso-trabajo-eitc-2027.html (HTTP 200 en vivo; en sitemap; tarjeta en blog.html)
 
 Detalle:
-  anterior: corregir-declaracion-1040-x
-  pagina creada: formulario-w2-plazo-1-febrero-2027.html (4 min de lectura)
-  anterior: corregir-declaracion-1040-x.html enlazado al nuevo
-  blog.html: tarjeta añadida (30 -> 31)
+  anterior: formulario-w2-plazo-1-febrero-2027
+  pagina creada: credito-ingreso-trabajo-eitc-2027.html (4 min de lectura)
+  anterior: formulario-w2-plazo-1-febrero-2027.html enlazado al nuevo
+  blog.html: tarjeta añadida (31 -> 32)
   blog.md: entrada añadida
   sitemap.xml: entrada añadida
   verificacion local: todo correcto
+  subido: credito-ingreso-trabajo-eitc-2027.html
   subido: formulario-w2-plazo-1-febrero-2027.html
-  subido: corregir-declaracion-1040-x.html
   subido: blog.html
   subido: blog.md
   subido: sitemap.xml
-  en vivo: https://pulidotax.com/formulario-w2-plazo-1-febrero-2027.html -> 200, en sitemap y en blog
+  en vivo: https://pulidotax.com/credito-ingreso-trabajo-eitc-2027.html -> 200, en sitemap y en blog
   registro del skill: entrada añadida
   registro: copia del skill instalado sincronizada

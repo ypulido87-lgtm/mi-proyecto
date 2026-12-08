@@ -1,0 +1,966 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Pulido Tax &amp; Accounting LLC · Orlando, FL</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="description" content="Noticias y guías del IRS explicadas en español claro para dueños de pequeños negocios: fechas límite, LLC, nómina, ITIN, deducciones y cambios del IRS.">
+  <link rel="canonical" href="https://pulidotax.com/blog.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Blog — Pulido Tax &amp; Accounting LLC · Orlando, FL">
+  <meta property="og:description" content="Noticias y guías del IRS explicadas en español claro para dueños de pequeños negocios: fechas límite, LLC, nómina, ITIN, deducciones y cambios del IRS.">
+  <meta property="og:url" content="https://pulidotax.com/blog.html">
+  <meta property="og:site_name" content="Pulido Tax &amp; Accounting LLC">
+  <meta property="og:locale" content="es_US">
+  <meta property="og:image" content="https://pulidotax.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pulido Tax &amp; Accounting LLC: contabilidad e impuestos en español, Orlando, FL">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* ─── BASE VARIABLES ─────────────────────────────────── */
+    :root {
+      --blue:#0D2B45;--blue-mid:#1A4A72;--blue-deep:#0A2038;--blue-pale:#E6EEF5;
+      --gold:#B87333;--gold-pale:#FDF0E4;--gold-mid:#9A5E24;--charcoal:#2C2C2C;
+      --text:#3D3D3D;--muted:#6B7685;--hint:#9AAAB8;--surface:#FDF6EE;
+      --white:#FFFFFF;--border:#E0DDD8;--border-warm:#D9C8B4;
+      --wa:#25D366;--wa-dark:#1DA851;
+      --cat-personal:#1A4A72;--cat-llc:#B87333;--cat-nomina:#5B7B4F;--cat-fechas:#A0452E;--cat-irs:#5A4A7A;
+      --font-d:'Cormorant Garamond',Georgia,serif;
+      --font-b:'DM Sans',system-ui,sans-serif;
+      --max:1160px;--r:6px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    html{scroll-behavior:smooth;}
+    body{font-family:var(--font-b);color:var(--text);background:var(--white);-webkit-font-smoothing:antialiased;}
+    img{max-width:100%;display:block;}
+    a{text-decoration:none;color:inherit;}
+    .container{max-width:var(--max);margin:0 auto;padding:0 24px;}
+
+    /* ─── BUTTONS ────────────────────────────────────────── */
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 30px;border-radius:var(--r);font-family:var(--font-b);font-size:.92rem;font-weight:500;letter-spacing:.02em;cursor:pointer;border:none;transition:all .22s ease;white-space:nowrap;}
+    .btn-white{background:var(--white);color:var(--blue);}
+    .btn-white:hover{background:var(--blue-pale);}
+    .btn-wa{background:var(--wa);color:var(--white);}
+    .btn-wa:hover{background:var(--wa-dark);}
+    .btn-ghost{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,.45);}
+    .btn-ghost:hover{border-color:var(--white);background:rgba(255,255,255,.08);}
+    .btn-gold{background:var(--gold);color:var(--white);}
+    .btn-gold:hover{background:var(--gold-mid);}
+    .btn-blue{background:var(--blue);color:var(--white);}
+    .btn-blue:hover{background:var(--blue-mid);}
+
+    /* ─── NAV ────────────────────────────────────────────── */
+    #site-header{position:sticky;top:0;z-index:1000;background:var(--white);transition:box-shadow .3s ease;}
+    #site-header.scrolled{box-shadow:0 2px 20px rgba(13,43,69,.12);}
+    nav.main-nav{max-width:var(--max);margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:32px;height:72px;}
+    .nav-logo{flex-shrink:0;}
+    .nav-links{display:flex;list-style:none;gap:28px;margin-left:auto;}
+    .nav-links a{font-size:.88rem;font-weight:500;color:var(--charcoal);letter-spacing:.02em;transition:color .2s;padding-bottom:2px;border-bottom:1.5px solid transparent;}
+    .nav-links a:hover,.nav-links a.active{color:var(--blue);border-bottom-color:var(--gold);}
+    .nav-links a.active{font-weight:600;color:var(--gold);border-bottom-color:var(--gold);}
+    .nav-actions{display:flex;align-items:center;gap:12px;flex-shrink:0;}
+    .btn-nav-cta{background:var(--blue);color:var(--white);padding:10px 20px;border-radius:var(--r);font-size:.84rem;font-weight:500;transition:background .2s;white-space:nowrap;}
+    .btn-nav-cta:hover{background:var(--blue-mid);}
+    .lang-toggle{display:flex;border:1px solid var(--border);border-radius:20px;overflow:hidden;}
+    .lang-btn{padding:5px 12px;font-size:.78rem;font-weight:600;font-family:var(--font-b);cursor:pointer;border:none;background:transparent;color:var(--muted);transition:all .2s;}
+    .lang-btn.active{background:var(--blue);color:var(--white);}
+    .burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px;}
+    .burger span{display:block;width:24px;height:2px;background:var(--charcoal);border-radius:2px;transition:all .3s ease;}
+    .burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+    .burger.open span:nth-child(2){opacity:0;transform:scaleX(0);}
+    .burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+    .mobile-menu{display:none;flex-direction:column;background:var(--white);border-top:1px solid var(--border);padding:24px;gap:20px;position:fixed;top:72px;left:0;right:0;z-index:999;box-shadow:0 8px 24px rgba(0,0,0,.12);transform:translateY(-10px);opacity:0;transition:all .3s ease;}
+    .mobile-menu.open{display:flex;transform:translateY(0);opacity:1;}
+    .mobile-menu a{font-size:1rem;font-weight:500;color:var(--charcoal);padding:4px 0;}
+    .mobile-menu a:hover{color:var(--blue);}
+    .mobile-menu a.active{color:var(--gold);font-weight:600;}
+    .mob-wa-btn{display:inline-flex;align-items:center;gap:8px;background:var(--wa);color:var(--white);padding:12px 20px;border-radius:var(--r);font-size:.9rem;font-weight:500;margin-top:4px;}
+
+    /* ─── PAGE HERO ──────────────────────────────────────── */
+    .page-hero{background:var(--blue);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z' fill='none' stroke='rgba(255,255,255,0.03)' stroke-width='1'/%3E%3C/svg%3E");padding:56px 0 48px;min-height:300px;display:flex;align-items:center;}
+    .page-hero-inner{max-width:700px;}
+    .breadcrumb{display:flex;align-items:center;gap:8px;font-size:.78rem;color:rgba(255,255,255,.45);margin-bottom:20px;letter-spacing:.02em;}
+    .breadcrumb a{color:rgba(255,255,255,.55);transition:color .2s;}
+    .breadcrumb a:hover{color:rgba(255,255,255,.85);}
+    .breadcrumb-sep{color:rgba(255,255,255,.3);}
+    .page-eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#e8b080;margin-bottom:14px;}
+    .page-h1{font-family:var(--font-d);font-size:48px;font-weight:600;color:var(--white);line-height:1.15;margin-bottom:18px;}
+    .page-hero-p{font-size:1rem;color:rgba(255,255,255,.7);line-height:1.7;max-width:580px;}
+
+    /* ─── FILTER BAR ─────────────────────────────────────── */
+    .filter-bar{position:sticky;top:72px;z-index:900;background:var(--white);border-bottom:1px solid var(--border);padding:16px 0;}
+    .filter-inner{display:flex;align-items:center;flex-wrap:wrap;gap:12px;}
+    .filter-pills{display:flex;flex-wrap:wrap;gap:8px;}
+    .pill{padding:7px 16px;border-radius:20px;border:1px solid var(--border);background:var(--white);color:var(--muted);font-family:var(--font-b);font-size:.8rem;font-weight:500;cursor:pointer;transition:all .2s ease;white-space:nowrap;}
+    .pill:hover{border-color:var(--gold);color:var(--gold);}
+    .pill.active{background:var(--blue);border-color:var(--blue);color:var(--white);}
+    .sort-wrap{margin-left:auto;display:flex;align-items:center;gap:8px;}
+    .sort-select{font-family:var(--font-b);font-size:.8rem;color:var(--charcoal);padding:7px 12px;border:1px solid var(--border);border-radius:var(--r);background:var(--white);cursor:pointer;}
+
+    /* ─── BLOG GRID ──────────────────────────────────────── */
+    .blog-section{background:var(--surface);padding:64px 0 80px;}
+    .blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+    .post-card{background:var(--white);border:1px solid var(--border);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;transition:all .3s ease;opacity:1;transform:translateY(0);}
+    .post-card:hover{transform:translateY(-5px);box-shadow:0 12px 32px rgba(13,43,69,.12);}
+    .post-card.hidden-cat{display:none;}
+    .post-card.fading{opacity:0;transform:translateY(10px);}
+    .post-band{padding:10px 22px;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--white);}
+    .band-personal{background:var(--cat-personal);}
+    .band-llc{background:var(--cat-llc);}
+    .band-nomina{background:var(--cat-nomina);}
+    .band-fechas{background:var(--cat-fechas);}
+    .band-irs{background:var(--cat-irs);}
+    .post-body{padding:24px 22px 26px;display:flex;flex-direction:column;flex:1;}
+    .post-date{font-size:.78rem;color:var(--hint);margin-bottom:10px;letter-spacing:.02em;}
+    .post-title{font-family:var(--font-d);font-size:23px;font-weight:600;color:var(--blue);line-height:1.25;margin-bottom:12px;}
+    .post-excerpt{font-size:.88rem;color:var(--muted);line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+    .post-meta{font-size:.76rem;color:var(--hint);margin-bottom:16px;}
+    .post-more{margin-top:auto;font-size:.88rem;font-weight:600;color:var(--gold);cursor:pointer;background:none;border:none;font-family:var(--font-b);text-align:left;padding:0;transition:color .2s;}
+    .post-more:hover{color:var(--gold-mid);}
+
+    /* ─── SUBSCRIBE ──────────────────────────────────────── */
+    .subscribe-section{background:var(--blue);padding:80px 0;text-align:center;}
+    .subscribe-h2{font-family:var(--font-d);font-size:38px;font-weight:600;color:var(--white);line-height:1.2;margin-bottom:16px;}
+    .subscribe-p{font-size:1rem;color:rgba(255,255,255,.7);max-width:520px;margin:0 auto 36px;line-height:1.7;}
+    .btn-subscribe{font-size:1rem;padding:16px 36px;}
+
+    /* ─── DISCLAIMER ─────────────────────────────────────── */
+    .disclaimer-section{background:var(--white);padding:36px 0;}
+    .disclaimer-p{font-size:.8rem;color:var(--muted);text-align:center;max-width:640px;margin:0 auto;line-height:1.7;}
+
+    /* ─── CTA FINAL ──────────────────────────────────────── */
+    #cta-final{background:#060F18;padding:100px 0;text-align:center;}
+    .cta-line{width:80px;height:2px;background:var(--gold);margin:0 auto 40px;}
+    #cta-final h2{font-family:var(--font-d);font-size:48px;font-weight:600;color:var(--white);line-height:1.2;margin-bottom:20px;max-width:700px;margin-left:auto;margin-right:auto;}
+    #cta-final p{font-size:1rem;color:rgba(255,255,255,.65);max-width:520px;margin:0 auto 44px;line-height:1.7;}
+    .cta-btns{display:flex;justify-content:center;flex-wrap:wrap;gap:16px;}
+
+    /* ─── FOOTER ─────────────────────────────────────────── */
+    footer{background:#060F18;border-top:1px solid rgba(255,255,255,.07);padding:64px 0 32px;}
+    .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px;}
+    .footer-brand p{font-size:.88rem;color:rgba(255,255,255,.45);margin-top:16px;line-height:1.7;max-width:260px;}
+    .footer-social{display:flex;gap:14px;margin-top:16px;}
+    .footer-social a{color:rgba(255,255,255,.5);display:inline-flex;transition:color .2s;}
+    .footer-social a:hover{color:var(--white);}
+    .footer-col h3{font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;}
+    .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
+    .footer-col ul li a,.footer-col ul li{font-size:.85rem;color:rgba(255,255,255,.5);transition:color .2s;line-height:1.5;}
+    .footer-col ul li a:hover{color:var(--white);}
+    .footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:28px;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:16px;}
+    .footer-copy{font-size:.78rem;color:rgba(255,255,255,.3);line-height:1.7;max-width:600px;}
+
+    /* ─── WA FLOAT ───────────────────────────────────────── */
+    .wa-float{position:fixed;bottom:28px;right:28px;z-index:9999;width:56px;height:56px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);transition:all .25s ease;}
+    .wa-float:hover{background:var(--wa-dark);transform:scale(1.08);}
+    .wa-float svg{width:28px;height:28px;fill:var(--white);}
+
+    /* ─── REVEAL ANIMATION ───────────────────────────────── */
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease;}
+    .reveal.visible{opacity:1;transform:translateY(0);}
+
+    /* ─── RESPONSIVE ─────────────────────────────────────── */
+    /* El menu tiene 7 enlaces: por debajo de ~1120px no caben en una sola fila
+       y se partian en dos. Pasamos al menu desplegable antes de que eso pase. */
+    @media(max-width:1120px){
+      .nav-links{display:none;}
+      .btn-nav-cta{display:none;}
+      .burger{display:flex;}
+    }
+    @media(max-width:900px){
+      .blog-grid{grid-template-columns:1fr 1fr;}
+      .footer-grid{grid-template-columns:1fr 1fr;gap:32px;}
+      .nav-links{display:none;}
+      .btn-nav-cta{display:none;}
+      .burger{display:flex;}
+      .page-h1{font-size:36px;}
+      #cta-final h2{font-size:34px;}
+      .subscribe-h2{font-size:30px;}
+      .sort-wrap{margin-left:0;width:100%;}
+    }
+    @media(max-width:600px){
+      .page-hero{padding:44px 0 40px;min-height:260px;}
+      .page-h1{font-size:28px;}
+      .blog-grid{grid-template-columns:1fr;}
+      .footer-grid{grid-template-columns:1fr;gap:28px;}
+      .subscribe-h2{font-size:26px;}
+      .btn-subscribe{white-space:normal;text-align:center;}
+    }
+  </style>
+</head>
+<body>
+
+<!-- WA FLOAT BUTTON -->
+<a href="https://wa.me/16892708845" target="_blank" rel="noopener" class="wa-float" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.836L0 24l6.335-1.506A11.946 11.946 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 0 1-5.002-1.368l-.359-.213-3.76.894.952-3.657-.234-.375A9.817 9.817 0 0 1 2.182 12c0-5.424 4.394-9.818 9.818-9.818 5.424 0 9.818 4.394 9.818 9.818 0 5.424-4.394 9.818-9.818 9.818z"/></svg>
+</a>
+
+<!-- ══════════════════════════════════════════════
+     NAV
+════════════════════════════════════════════════ -->
+<header id="site-header">
+  <nav class="main-nav">
+    <a href="index.html" class="nav-logo" aria-label="Pulido Tax &amp; Accounting LLC">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120" width="220" height="55">
+        <polygon points="60,4 112,60 60,116 8,60" fill="#0D2B45"/>
+        <polygon points="60,18 98,60 60,102 22,60" fill="none" stroke="#B87333" stroke-width="1.6"/>
+        <text x="60" y="72" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="42" font-weight="600" fill="#FFFFFF" letter-spacing="1">P</text>
+        <text x="136" y="58" font-family="Cormorant Garamond, Georgia, serif" font-size="46" font-weight="600" fill="#0D2B45" letter-spacing="5">PULIDO</text>
+        <line x1="136" y1="68" x2="472" y2="68" stroke="#B87333" stroke-width="1"/>
+        <text x="136" y="88" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="300" fill="#B87333" letter-spacing="4">TAX &amp; ACCOUNTING · LLC</text>
+      </svg>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" data-i18n="nav-inicio">Inicio</a></li>
+      <li><a href="servicios.html" data-i18n="nav-servicios">Servicios</a></li>
+      <li><a href="sobre-mi.html" data-i18n="nav-sobre">Sobre mí</a></li>
+      <li><a href="calculadora.html" data-i18n="nav-calculadora">Calculadora</a></li><li><a href="sales-tax.html" data-i18n="nav-salestax">Sales Tax</a></li>
+      <li><a href="blog.html" class="active" data-i18n="nav-blog">Blog</a></li>
+      <li><a href="contacto.html" data-i18n="nav-contacto">Contacto</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="https://wa.me/16892708845" target="_blank" rel="noopener" class="btn-nav-cta" data-i18n="nav-cta">Consulta gratis</a>
+      <div class="lang-toggle" role="group" aria-label="Idioma">
+        <button class="lang-btn active" id="btn-es" onclick="setLang('es')">ES</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+      <button class="burger" id="burger" aria-label="Menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu">
+  <a href="index.html" data-i18n="nav-inicio">Inicio</a>
+  <a href="servicios.html" data-i18n="nav-servicios">Servicios</a>
+  <a href="sobre-mi.html" data-i18n="nav-sobre">Sobre mí</a>
+  <a href="calculadora.html" data-i18n="nav-calculadora">Calculadora</a>
+  <a href="sales-tax.html" data-i18n="nav-salestax">Sales Tax</a>
+  <a href="blog.html" class="active" data-i18n="nav-blog">Blog</a>
+  <a href="contacto.html" data-i18n="nav-contacto">Contacto</a>
+  <a href="https://wa.me/16892708845" target="_blank" rel="noopener" class="mob-wa-btn">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.836L0 24l6.335-1.506A11.946 11.946 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 0 1-5.002-1.368l-.359-.213-3.76.894.952-3.657-.234-.375A9.817 9.817 0 0 1 2.182 12c0-5.424 4.394-9.818 9.818-9.818 5.424 0 9.818 4.394 9.818 9.818 0 5.424-4.394 9.818-9.818 9.818z"/></svg>
+    <span data-i18n="nav-wa-full">Escribir por WhatsApp</span>
+  </a>
+</nav>
+
+<main>
+<!-- ══════════════════════════════════════════════
+     HERO DE PÁGINA
+════════════════════════════════════════════════ -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-inner reveal">
+      <div class="breadcrumb">
+        <a href="index.html" data-i18n="breadcrumb-home">Inicio</a>
+        <span class="breadcrumb-sep">›</span>
+        <span data-i18n="breadcrumb-blog">Blog</span>
+      </div>
+      <p class="page-eyebrow" data-i18n="page-eyebrow">Manténgase informado</p>
+      <h1 class="page-h1" data-i18n="page-h1">Noticias y guías del IRS</h1>
+      <p class="page-hero-p" data-i18n="page-hero-p">Las normas cambian constantemente. Aquí se las explicamos en español claro — sin tecnicismos, sin letra chica.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     BARRA DE FILTROS
+════════════════════════════════════════════════ -->
+<div class="filter-bar">
+  <div class="container filter-inner">
+    <div class="filter-pills" id="filter-pills">
+      <button class="pill active" data-cat="all" data-i18n="f-all">Todos</button>
+      <button class="pill" data-cat="personal" data-i18n="f-personal">Impuestos personales</button>
+      <button class="pill" data-cat="llc" data-i18n="f-llc">Negocios y LLC</button>
+      <button class="pill" data-cat="nomina" data-i18n="f-nomina">Nómina</button>
+      <button class="pill" data-cat="fechas" data-i18n="f-fechas">Fechas límite</button>
+      <button class="pill" data-cat="irs" data-i18n="f-irs">Cambios del IRS</button>
+    </div>
+    <div class="sort-wrap">
+      <select class="sort-select" id="sort-select" aria-label="Ordenar artículos">
+        <option value="desc" data-i18n="sort-desc">Más recientes primero</option>
+        <option value="asc" data-i18n="sort-asc">Más antiguos primero</option>
+      </select>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     GRID DE ARTÍCULOS
+════════════════════════════════════════════════ -->
+<section class="blog-section">
+  <div class="container">
+    <div class="blog-grid" id="blog-grid">
+
+      <!-- ART 1 — Fechas límite -->
+      <article class="post-card reveal" data-cat="fechas" data-date="2026-01-12">
+        <div class="post-band band-fechas" data-i18n="f-fechas">Fechas límite</div>
+        <div class="post-body">
+          <p class="post-date">12 de enero, 2026</p>
+          <h2 class="post-title"><a href="fechas-limite-impuestos-2026.html">Fechas límite de impuestos 2026: el calendario que todo negocio debe conocer</a></h2>
+          <p class="post-excerpt">Abril 15, marzo 15, pagos trimestrales… Marque estas fechas en su calendario y evite multas por presentar tarde.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 4 min</p>
+          <a class="post-more" href="fechas-limite-impuestos-2026.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 2 — BOI -->
+      <article class="post-card reveal" data-cat="llc" data-date="2026-02-09">
+        <div class="post-band band-llc" data-i18n="f-llc">Negocios y LLC</div>
+        <div class="post-body">
+          <p class="post-date">9 de febrero, 2026</p>
+          <h2 class="post-title"><a href="boi-report-llc.html">¿Qué es el BOI Report y por qué su LLC podría necesitarlo?</a></h2>
+          <p class="post-excerpt">El reporte de beneficiarios reales explicado en palabras simples: qué es, quién debe presentarlo y qué pasó con las reglas recientes.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 4 min</p>
+          <a class="post-more" href="boi-report-llc.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 3 — ITIN vs SSN -->
+      <article class="post-card reveal" data-cat="personal" data-date="2026-03-16">
+        <div class="post-band band-personal" data-i18n="f-personal">Impuestos personales</div>
+        <div class="post-body">
+          <p class="post-date">16 de marzo, 2026</p>
+          <h2 class="post-title"><a href="itin-vs-ssn.html">ITIN vs SSN: qué necesita para declarar impuestos si es inmigrante</a></h2>
+          <p class="post-excerpt">No necesita ser ciudadano ni residente para declarar impuestos. Le explicamos la diferencia entre ITIN y SSN y cómo obtener el suyo.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 5 min</p>
+          <a class="post-more" href="itin-vs-ssn.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 4 — Empleado o 1099 -->
+      <article class="post-card reveal" data-cat="nomina" data-date="2026-04-20">
+        <div class="post-band band-nomina" data-i18n="f-nomina">Nómina</div>
+        <div class="post-body">
+          <p class="post-date">20 de abril, 2026</p>
+          <h2 class="post-title"><a href="empleado-o-contratista-1099.html">¿Empleado o contratista (1099)? La diferencia que puede costarle multas</a></h2>
+          <p class="post-excerpt">Clasificar mal a un trabajador es uno de los errores más caros que comete un pequeño negocio. Así se distingue uno del otro.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 5 min</p>
+          <a class="post-more" href="empleado-o-contratista-1099.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 5 — Deducciones -->
+      <article class="post-card reveal" data-cat="llc" data-date="2026-05-18">
+        <div class="post-band band-llc" data-i18n="f-llc">Negocios y LLC</div>
+        <div class="post-body">
+          <p class="post-date">18 de mayo, 2026</p>
+          <h2 class="post-title"><a href="deducciones-que-los-negocios-olvidan.html">5 deducciones que los pequeños negocios olvidan reclamar</a></h2>
+          <p class="post-excerpt">Oficina en casa, millaje, teléfono… Cada deducción olvidada es dinero que usted regala. Revise si está reclamando estas cinco.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 4 min</p>
+          <a class="post-more" href="deducciones-que-los-negocios-olvidan.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 6 — Cambios del IRS -->
+      <article class="post-card reveal" data-cat="irs" data-date="2026-06-15">
+        <div class="post-band band-irs" data-i18n="f-irs">Cambios del IRS</div>
+        <div class="post-body">
+          <p class="post-date">15 de junio, 2026</p>
+          <h2 class="post-title"><a href="cambios-del-irs-2026.html">Lo nuevo del IRS este año: cambios que afectan a su negocio</a></h2>
+          <p class="post-excerpt">Deducción estándar, millaje, límites de retiro y más: los montos que el IRS ajusta cada año y cómo le afectan a usted.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 4 min</p>
+          <a class="post-more" href="cambios-del-irs-2026.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 7 — Formulario 941 Q2 -->
+      <article class="post-card reveal" data-cat="nomina" data-date="2026-07-06">
+        <div class="post-band band-nomina" data-i18n="f-nomina">Nómina</div>
+        <div class="post-body">
+          <p class="post-date">6 de julio, 2026</p>
+          <h2 class="post-title"><a href="formulario-941-segundo-trimestre.html">31 de julio: vence el Formulario 941 del segundo trimestre</a></h2>
+          <p class="post-excerpt">Si tiene empleados, este mes debe presentar el reporte trimestral de nómina al IRS. Le explicamos qué es, quién debe presentarlo y cómo evitar multas.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 4 min</p>
+          <a class="post-more" href="formulario-941-segundo-trimestre.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 8 — Alivio automático de multas -->
+      <article class="post-card reveal" data-cat="irs" data-date="2026-07-14">
+        <div class="post-band band-irs" data-i18n="f-irs">Cambios del IRS</div>
+        <div class="post-body">
+          <p class="post-date">14 de julio, 2026</p>
+          <h2 class="post-title"><a href="perdon-automatico-de-multas-del-irs.html">El IRS ahora perdona ciertas multas de forma automática: ¿su negocio califica?</a></h2>
+          <p class="post-excerpt">Si usted ha declarado y pagado a tiempo, el IRS ya no le cobrará ciertas multas — y no necesita pedirlo. Le explicamos cómo funciona el nuevo programa.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 4 min</p>
+          <a class="post-more" href="perdon-automatico-de-multas-del-irs.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 9 — Alerta de estafas IRS -->
+      <article class="post-card reveal" data-cat="irs" data-date="2026-07-20">
+        <div class="post-band band-irs" data-i18n="f-irs">Cambios del IRS</div>
+        <div class="post-body">
+          <p class="post-date">20 de julio, 2026</p>
+          <h2 class="post-title"><a href="alerta-correos-falsos-del-irs.html">Alerta del IRS: cuidado con estos correos falsos y créditos fraudulentos</a></h2>
+          <p class="post-excerpt">El IRS advirtió esta semana sobre correos que se hacen pasar por "nuevos clientes" y un supuesto crédito de trabajo independiente que no existe. Le explicamos cómo reconocer el engaño.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 4 min</p>
+          <a class="post-more" href="alerta-correos-falsos-del-irs.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 10 — Pago estimado Q3 -->
+      <article class="post-card reveal" data-cat="fechas" data-date="2026-07-27">
+        <div class="post-band band-fechas" data-i18n="f-fechas">Fechas límite</div>
+        <div class="post-body">
+          <p class="post-date">27 de julio, 2026</p>
+          <h2 class="post-title"><a href="pago-estimado-15-de-septiembre.html">15 de septiembre: el pago estimado que muchos dueños de negocio olvidan</a></h2>
+          <p class="post-excerpt">Si trabaja por su cuenta o tiene un negocio, probablemente deba pagar impuestos cada trimestre. Le explicamos cuánto pagar y cómo evitar la multa.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 5 min</p>
+          <a class="post-more" href="pago-estimado-15-de-septiembre.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 11 — Crédito por licencia familiar pagada -->
+      <article class="post-card reveal" data-cat="nomina" data-date="2026-08-03">
+        <div class="post-band band-nomina" data-i18n="f-nomina">Nómina</div>
+        <div class="post-body">
+          <p class="post-date">3 de agosto, 2026</p>
+          <h2 class="post-title"><a href="credito-por-licencia-familiar-pagada.html">Si le paga licencia a un empleado, el IRS podría devolverle parte de ese dinero</a></h2>
+          <p class="post-excerpt">El IRS acaba de publicar la guía del crédito por licencia familiar y médica pagada, ahora permanente. Le explicamos si su negocio califica y qué necesita tener por escrito.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 5 min</p>
+          <a class="post-more" href="credito-por-licencia-familiar-pagada.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 12 — Deducción de horas extras y código TT -->
+      <article class="post-card reveal" data-cat="nomina" data-date="2026-08-10">
+        <div class="post-band band-nomina" data-i18n="f-nomina">Nómina</div>
+        <div class="post-body">
+          <p class="post-date">10 de agosto, 2026</p>
+          <h2 class="post-title"><a href="horas-extras-w2-codigo-tt.html">Horas extras: la casilla nueva del W-2 que este año usted sí tiene que llenar</a></h2>
+          <p class="post-excerpt">El IRS actualizó las reglas de la deducción de horas extras. Si usted paga overtime, desde 2026 debe reportarlo aparte en el W-2 — y si no lo hace, su empleado pierde la deducción.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 5 min</p>
+          <a class="post-more" href="horas-extras-w2-codigo-tt.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 13 — Business Tax Account -->
+      <article class="post-card reveal" data-cat="irs" data-date="2026-08-17">
+        <div class="post-band band-irs" data-i18n="f-irs">Cambios del IRS</div>
+        <div class="post-body">
+          <p class="post-date">17 de agosto, 2026</p>
+          <h2 class="post-title"><a href="cuenta-en-linea-del-irs-para-negocios.html">Su negocio ya puede ver sus deudas y avisos del IRS en línea, sin llamar por teléfono</a></h2>
+          <p class="post-excerpt">El IRS amplió su cuenta en línea para negocios: consultar saldos, pagar, bajar transcripciones y leer avisos sin esperas telefónicas. Le explicamos quién puede usarla — y quién todavía no.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 5 min</p>
+          <a class="post-more" href="cuenta-en-linea-del-irs-para-negocios.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 14 — Serie tarjetas 1/6 -->
+      <article class="post-card reveal" data-cat="llc" data-date="2026-08-24">
+        <div class="post-band band-llc" data-i18n="f-llc">Negocios y LLC</div>
+        <div class="post-body">
+          <p class="post-date">24 de agosto, 2026</p>
+          <h2 class="post-title"><a href="no-mezclar-tarjeta-personal-y-del-negocio.html">Nunca mezcle la tarjeta personal con la del negocio</a></h2>
+          <p class="post-excerpt">Pagar el mercado y los suministros del negocio con la misma tarjeta parece práctico — hasta que llega la temporada de impuestos o un problema legal. Primera parte de nuestra serie sobre tarjetas de crédito.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 5 min</p>
+          <a class="post-more" href="no-mezclar-tarjeta-personal-y-del-negocio.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 15 — Fecha limite 15 sept extensiones -->
+      <article class="post-card reveal" data-cat="fechas" data-date="2026-09-03">
+        <div class="post-band band-fechas" data-i18n="f-fechas">Fechas límite</div>
+        <div class="post-body">
+          <p class="post-date">3 de septiembre, 2026</p>
+          <h2 class="post-title"><a href="extension-llc-s-corp-15-de-septiembre.html">15 de septiembre: la fecha final para las LLC y S-Corps que pidieron extensión</a></h2>
+          <p class="post-excerpt">Si su empresa pidió prórroga en marzo, este es el último plazo — y la multa por presentar tarde se multiplica por cada socio. Faltan pocos días.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 5 min</p>
+          <a class="post-more" href="extension-llc-s-corp-15-de-septiembre.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 16 — Serie tarjetas #2: construir credito desde cero -->
+      <article class="post-card reveal" data-cat="llc" data-date="2026-09-07">
+        <div class="post-band band-llc" data-i18n="f-llc">Negocios y LLC</div>
+        <div class="post-body">
+          <p class="post-date">7 de septiembre, 2026</p>
+          <h2 class="post-title"><a href="como-construir-credito-para-su-negocio.html">Cómo construir crédito para su negocio desde cero</a></h2>
+          <p class="post-excerpt">Separar sus tarjetas fue el primer paso. Ahora toca construir un historial de crédito que sea de su negocio, no suyo — le explicamos por dónde empezar de verdad.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 5 min</p>
+          <a class="post-more" href="como-construir-credito-para-su-negocio.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 17 — Serie tarjetas #3: costo real de pagar solo el minimo -->
+      <article class="post-card reveal" data-cat="llc" data-date="2026-09-15">
+        <div class="post-band band-llc" data-i18n="f-llc">Negocios y LLC</div>
+        <div class="post-body">
+          <p class="post-date">15 de septiembre, 2026</p>
+          <h2 class="post-title"><a href="costo-de-pagar-solo-el-minimo.html">El costo real de pagar solo el mínimo en la tarjeta de su negocio</a></h2>
+          <p class="post-excerpt">Pagar el mínimo cada mes se siente manejable — hasta que hace la cuenta de cuánto termina pagando de más. Un ejemplo sencillo para entenderlo de verdad.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 5 min</p>
+          <a class="post-more" href="costo-de-pagar-solo-el-minimo.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 18 — Alerta IRS: falso credito tributario tribal -->
+      <article class="post-card reveal" data-cat="irs" data-date="2026-09-23">
+        <div class="post-band band-irs" data-i18n="f-irs">Cambios del IRS</div>
+        <div class="post-body">
+          <p class="post-date">23 de septiembre, 2026</p>
+          <h2 class="post-title"><a href="alerta-credito-tributario-tribal-falso.html">Alerta del IRS: cuidado con el falso "Crédito Tributario Tribal"</a></h2>
+          <p class="post-excerpt">El IRS advirtió esta semana sobre promotores que venden un supuesto "Crédito Tributario Tribal" que simplemente no existe bajo la ley federal. Le explicamos cómo reconocer este tipo de engaño.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 4 min</p>
+          <a class="post-more" href="alerta-credito-tributario-tribal-falso.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 19 — Salario minimo Florida $15 -->
+      <article class="post-card reveal" data-cat="nomina" data-date="2026-09-28">
+        <div class="post-band band-nomina" data-i18n="f-nomina">Nómina</div>
+        <div class="post-body">
+          <p class="post-date">28 de septiembre, 2026</p>
+          <h2 class="post-title"><a href="salario-minimo-florida-15-dolares.html">El salario mínimo de Florida llega a $15 el 30 de septiembre: lo que debe cambiar en su nómina</a></h2>
+          <p class="post-excerpt">El salario mínimo de Florida llega a $15/hora el 30 de sept de 2026. Qué debe actualizar en su nómina y cómo afecta a empleados con propina.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 5 min</p>
+          <a class="post-more" href="salario-minimo-florida-15-dolares.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 20 — Plazo extendido 15 oct (Form 4868) -->
+      <article class="post-card reveal" data-cat="fechas" data-date="2026-10-06">
+        <div class="post-band band-fechas" data-i18n="f-fechas">Fechas límite</div>
+        <div class="post-body">
+          <p class="post-date">6 de octubre, 2026</p>
+          <h2 class="post-title"><a href="extension-declaracion-15-de-octubre.html">15 de octubre: el plazo final si pidió extensión para su declaración personal o de su negocio</a></h2>
+          <p class="post-excerpt">Si presentó el Formulario 4868 en abril, su plazo para declarar termina el 15 de octubre — pero atención: la extensión es para presentar, no para pagar.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 4 min</p>
+          <a class="post-more" href="extension-declaracion-15-de-octubre.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 21 — Serie tarjetas #4: gastos deducibles -->
+      <article class="post-card reveal" data-cat="llc" data-date="2026-10-06">
+        <div class="post-band band-llc" data-i18n="f-llc">Negocios y LLC</div>
+        <div class="post-body">
+          <p class="post-date">6 de octubre, 2026</p>
+          <h2 class="post-title"><a href="gastos-de-tarjeta-que-si-puede-deducir.html">Qué gastos de la tarjeta de su negocio sí puede deducir (y cuáles no)</a></h2>
+          <p class="post-excerpt">Suministros, software, publicidad… ¿y los intereses? Le explicamos qué gastos pagados con tarjeta se pueden deducir, cuáles no, y por qué el interés de la tarjeta del negocio cuenta y el de la personal no.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 5 min</p>
+          <a class="post-more" href="gastos-de-tarjeta-que-si-puede-deducir.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 22 — Serie tarjetas #5: organizar recibos -->
+      <article class="post-card reveal" data-cat="llc" data-date="2026-10-06">
+        <div class="post-band band-llc" data-i18n="f-llc">Negocios y LLC</div>
+        <div class="post-body">
+          <p class="post-date">6 de octubre, 2026</p>
+          <h2 class="post-title"><a href="como-organizar-los-recibos.html">Cómo organizar los recibos para que la contabilidad no sea un caos</a></h2>
+          <p class="post-excerpt">Un sistema simple de cuatro hábitos, qué pide el IRS como respaldo y cuánto tiempo conviene guardar cada documento.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 5 min</p>
+          <a class="post-more" href="como-organizar-los-recibos.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 23 — Serie tarjetas #6: salir de deuda -->
+      <article class="post-card reveal" data-cat="llc" data-date="2026-10-06">
+        <div class="post-band band-llc" data-i18n="f-llc">Negocios y LLC</div>
+        <div class="post-body">
+          <p class="post-date">6 de octubre, 2026</p>
+          <h2 class="post-title"><a href="como-salir-de-deuda-de-tarjetas.html">Si ya tiene deuda en tarjetas: cómo salir de ella de forma ordenada</a></h2>
+          <p class="post-excerpt">Cómo priorizar, qué evitar y por qué no debe sacrificar el pago de impuestos para pagar la tarjeta.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 5 min</p>
+          <a class="post-more" href="como-salir-de-deuda-de-tarjetas.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 24 — 1099-NEC umbral $2,000 -->
+      <article class="post-card reveal" data-cat="nomina" data-date="2026-10-13">
+        <div class="post-band band-nomina" data-i18n="f-nomina">Nómina</div>
+        <div class="post-body">
+          <p class="post-date">13 de octubre, 2026</p>
+          <h2 class="post-title"><a href="1099-nec-umbral-2000.html">1099-NEC: el umbral sube de $600 a $2,000 — lo que debe saber antes de pagar a contratistas en 2026</a></h2>
+          <p class="post-excerpt">A partir de 2026, el IRS exige el Formulario 1099-NEC desde $2,000 y ya no desde $600. Qué cambia, qué no, y qué hacer antes de que termine el año.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 4 min</p>
+          <a class="post-more" href="1099-nec-umbral-2000.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 25 — Pago estimado 15 enero 2027 -->
+      <article class="post-card reveal" data-cat="fechas" data-date="2026-10-19">
+        <div class="post-band band-fechas" data-i18n="f-fechas">Fechas límite</div>
+        <div class="post-body">
+          <p class="post-date">19 de octubre, 2026</p>
+          <h2 class="post-title"><a href="ultimo-pago-estimado-15-de-enero-2027.html">15 de enero de 2027: el último pago estimado del año (y cómo saber si usted puede omitirlo)</a></h2>
+          <p class="post-excerpt">El cuarto pago de impuestos estimados de 2026 vence el 15 de enero de 2027. Quién lo hace, quién puede omitirlo y qué evitar.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 4 min</p>
+          <a class="post-more" href="ultimo-pago-estimado-15-de-enero-2027.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 26 — Formulario 941 tercer trimestre -->
+      <article class="post-card reveal" data-cat="nomina" data-date="2026-10-26">
+        <div class="post-band band-nomina" data-i18n="f-nomina">Nómina</div>
+        <div class="post-body">
+          <p class="post-date">26 de octubre, 2026</p>
+          <h2 class="post-title"><a href="formulario-941-tercer-trimestre.html">Formulario 941 del tercer trimestre: vence el lunes 2 de noviembre, no el 31 de octubre</a></h2>
+          <p class="post-excerpt">El reporte trimestral de nómina de julio a septiembre se presenta esta semana. Le explicamos por qué la fecha corre al 2 de noviembre, quién debe presentarlo y qué plazo extra existe si depositó a tiempo.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 3 min</p>
+          <a class="post-more" href="formulario-941-tercer-trimestre.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 27 — Carta del IRS -->
+      <article class="post-card reveal" data-cat="irs" data-date="2026-11-02">
+        <div class="post-band band-irs" data-i18n="f-irs">Cambios del IRS</div>
+        <div class="post-body">
+          <p class="post-date">2 de noviembre, 2026</p>
+          <h2 class="post-title"><a href="carta-del-irs-que-hacer.html">Recibió una carta del IRS: qué hacer en los primeros pasos</a></h2>
+          <p class="post-excerpt">Una carta del IRS no siempre significa un problema. Le explicamos cómo leerla, cuándo debe responder, qué hacer si debe dinero o no está de acuerdo, y cómo reconocer una comunicación falsa.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 4 min</p>
+          <a class="post-more" href="carta-del-irs-que-hacer.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <!-- ART 28 — Formulario W-9 -->
+      <article class="post-card reveal" data-cat="nomina" data-date="2026-11-10">
+        <div class="post-band band-nomina" data-i18n="f-nomina">Nómina</div>
+        <div class="post-body">
+          <p class="post-date">10 de noviembre, 2026</p>
+          <h2 class="post-title"><a href="formulario-w9-contratistas.html">Formulario W-9: pídalo a sus contratistas antes de pagarles</a></h2>
+          <p class="post-excerpt">Antes de que termine el año es buen momento para tener en orden los datos de las personas a quienes paga como contratistas. El Formulario W-9 es la herramienta para hacerlo.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 3 min</p>
+          <a class="post-more" href="formulario-w9-contratistas.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <article class="post-card reveal" data-cat="personal" data-date="2026-11-16">
+        <div class="post-band band-personal" data-i18n="f-personal">Impuestos personales</div>
+        <div class="post-body">
+          <p class="post-date">16 de noviembre, 2026</p>
+          <h2 class="post-title"><a href="impuesto-trabajo-cuenta-propia.html">Impuesto de trabajo por cuenta propia: el 15.3% que muchos no esperan</a></h2>
+          <p class="post-excerpt">Quien trabaja por su cuenta no solo paga impuesto sobre la renta: también paga su propio Seguro Social y Medicare. Le explicamos cómo funciona, con un ejemplo, y cómo prepararse.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 4 min</p>
+          <a class="post-more" href="impuesto-trabajo-cuenta-propia.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <article class="post-card reveal" data-cat="personal" data-date="2026-11-23">
+        <div class="post-band band-personal" data-i18n="f-personal">Impuestos personales</div>
+        <div class="post-body">
+          <p class="post-date">23 de noviembre, 2026</p>
+          <h2 class="post-title"><a href="corregir-declaracion-1040-x.html">Cometió un error en su declaración: cómo corregirla con el Formulario 1040-X</a></h2>
+          <p class="post-excerpt">Si ya presentó su declaración y se dio cuenta de un error, no siempre hay que enmendarla. Le explicamos cuándo sí, cuál es el plazo, cuánto tarda y cómo darle seguimiento.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 4 min</p>
+          <a class="post-more" href="corregir-declaracion-1040-x.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+      <article class="post-card reveal" data-cat="nomina" data-date="2026-11-30">
+        <div class="post-band band-nomina" data-i18n="f-nomina">Nómina</div>
+        <div class="post-body">
+          <p class="post-date">30 de noviembre, 2026</p>
+          <h2 class="post-title"><a href="formulario-w2-plazo-1-febrero-2027.html">Formulario W-2 de sus empleados: el plazo es el 1 de febrero de 2027</a></h2>
+          <p class="post-excerpt">Si pagó salarios a empleados en 2026, enero es el mes de los Formularios W-2 y W-3. Prepararse en diciembre evita errores y multas por presentación tardía.</p>
+          <p class="post-meta"><span data-i18n="read-time">Tiempo de lectura</span>: 4 min</p>
+          <a class="post-more" href="formulario-w2-plazo-1-febrero-2027.html"><span data-i18n="read-more">Leer más →</span></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ══════════════════════════════════════════════
+     SUSCRIPCIÓN
+════════════════════════════════════════════════ -->
+<section class="subscribe-section">
+  <div class="container">
+    <h2 class="subscribe-h2 reveal" data-i18n="sub-h2">No se pierda ningún cambio del IRS</h2>
+    <p class="subscribe-p reveal" data-i18n="sub-p">Cuando haya una fecha límite cerca o un cambio importante que afecte a los pequeños negocios, le avisamos directamente — sin spam, sin correos interminables.</p>
+    <div class="reveal">
+      <a href="https://wa.me/16892708845?text=Hola,%20quiero%20recibir%20avisos%20de%20noticias%20del%20IRS" target="_blank" rel="noopener" class="btn btn-wa btn-subscribe">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.836L0 24l6.335-1.506A11.946 11.946 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 0 1-5.002-1.368l-.359-.213-3.76.894.952-3.657-.234-.375A9.817 9.817 0 0 1 2.182 12c0-5.424 4.394-9.818 9.818-9.818 5.424 0 9.818 4.394 9.818 9.818 0 5.424-4.394 9.818-9.818 9.818z"/></svg>
+        <span data-i18n="sub-btn">Recibir avisos por WhatsApp →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     DISCLAIMER
+════════════════════════════════════════════════ -->
+<section class="disclaimer-section">
+  <div class="container">
+    <p class="disclaimer-p" data-i18n="disclaimer">Los artículos de este blog son informativos y no constituyen asesoría fiscal o legal personalizada. Cada situación es única — consulte con un profesional antes de tomar decisiones.</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     CTA FINAL
+════════════════════════════════════════════════ -->
+<section id="cta-final">
+  <div class="container">
+    <div class="cta-line"></div>
+    <h2 class="reveal" data-i18n="cta-h2">La primera consulta es completamente gratuita</h2>
+    <p class="reveal" data-i18n="cta-p">Sin compromiso. Sin letra chica. Solo una conversación honesta sobre su negocio y cómo podemos ayudarle.</p>
+    <div class="cta-btns reveal">
+      <a href="https://wa.me/16892708845" target="_blank" rel="noopener" class="btn btn-white" data-i18n="cta-btn1">Solicitar consulta</a>
+      <a href="https://wa.me/16892708845" target="_blank" rel="noopener" class="btn btn-wa">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.522 5.836L0 24l6.335-1.506A11.946 11.946 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 0 1-5.002-1.368l-.359-.213-3.76.894.952-3.657-.234-.375A9.817 9.817 0 0 1 2.182 12c0-5.424 4.394-9.818 9.818-9.818 5.424 0 9.818 4.394 9.818 9.818 0 5.424-4.394 9.818-9.818 9.818z"/></svg>
+        <span data-i18n="cta-btn2">Escribir por WhatsApp</span>
+      </a>
+      <a href="https://wa.me/message/KVLU2ES35ICIO1" target="_blank" rel="noopener" class="btn btn-gold cta-agenda">Agenda tu consulta gratis</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════ -->
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120" width="200" height="50">
+          <polygon points="60,4 112,60 60,116 8,60" fill="#1A4A72"/>
+          <polygon points="60,18 98,60 60,102 22,60" fill="none" stroke="#B87333" stroke-width="1.6"/>
+          <text x="60" y="72" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="42" font-weight="600" fill="#FFFFFF" letter-spacing="1">P</text>
+          <text x="136" y="58" font-family="Cormorant Garamond, Georgia, serif" font-size="46" font-weight="600" fill="#FFFFFF" letter-spacing="5">PULIDO</text>
+          <line x1="136" y1="68" x2="472" y2="68" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+          <text x="136" y="88" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="300" fill="#B87333" letter-spacing="4">TAX &amp; ACCOUNTING · LLC</text>
+        </svg>
+        <p data-i18n="footer-tagline">Contadora para pequeños negocios latinos en Orlando, Florida. Atendemos en español.</p>
+        <div style="margin-top:18px"><a href="https://wa.me/message/KVLU2ES35ICIO1" target="_blank" rel="noopener" class="btn btn-gold cta-agenda">Agenda tu consulta gratis</a></div>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/yuditpulidotax" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.13 1.44-2.13 2.94v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/pulidotax.accounting" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="footer-nav">Navegación</h3>
+        <ul>
+          <li><a href="index.html" data-i18n="nav-inicio">Inicio</a></li>
+          <li><a href="servicios.html" data-i18n="nav-servicios">Servicios</a></li>
+          <li><a href="sobre-mi.html" data-i18n="nav-sobre">Sobre mí</a></li>
+          <li><a href="calculadora.html" data-i18n="nav-calculadora">Calculadora</a></li><li><a href="sales-tax.html" data-i18n="nav-salestax">Sales Tax</a></li>
+          <li><a href="blog.html" data-i18n="nav-blog">Blog</a></li>
+          <li><a href="contacto.html" data-i18n="nav-contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="footer-serv">Servicios</h3>
+        <ul>
+          <li><a href="servicios.html#bookkeeping" data-i18n="s1-title">Bookkeeping Mensual</a></li>
+          <li><a href="servicios.html#impuestos" data-i18n="s2-title">Declaración de Impuestos</a></li>
+          <li><a href="servicios.html#llc-corp" data-i18n="s3-title">Contabilidad LLC / Corp</a></li>
+          <li><a href="servicios.html#nomina" data-i18n="s4-title">Nómina (Payroll)</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="footer-contact">Contacto</h3>
+        <ul>
+          <li>📍 Orlando, Florida</li>
+          <li id="footer-gate-btn" style="list-style:none;">
+            <a href="#" onclick="revealFooterContact(event)" style="color:#B87333;font-size:0.85rem;">
+              📲 Ver datos de contacto
+            </a>
+          </li>
+          <li id="footer-email" style="display:none;list-style:none;"><a href="mailto:yudit@pulidotax.com">yudit@pulidotax.com</a></li>
+          <li id="footer-phone" style="display:none;list-style:none;"><a href="https://wa.me/16892708845">(689) 270-8845</a></li>
+          <li style="margin-top:12px;color:rgba(255,255,255,.6);font-size:.82rem;" data-i18n="footer-hours">Lun–Vie: 9am–6pm<br>Sáb y Dom: Cerrado</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2026 Pulido Tax &amp; Accounting LLC · Orlando, FL · <span data-i18n="footer-copy">Todos los derechos reservados. Los servicios ofrecidos no constituyen asesoría legal. Consulte a un profesional certificado para su situación específica.</span></p>
+      <p style="font-size:.78rem;color:rgba(255,255,255,.25);" data-i18n="footer-design">Diseño web profesional</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+const T={
+  es:{
+    /* ── NAV ── */
+    'nav-inicio':'Inicio','nav-servicios':'Servicios','nav-sobre':'Sobre mí','nav-calculadora':'Calculadora','nav-salestax':'Sales Tax','nav-blog':'Blog',
+    'nav-contacto':'Contacto','nav-cta':'Consulta gratis','nav-wa-full':'Escribir por WhatsApp',
+    /* ── BREADCRUMB ── */
+    'breadcrumb-home':'Inicio','breadcrumb-blog':'Blog',
+    /* ── PAGE HERO ── */
+    'page-eyebrow':'Manténgase informado',
+    'page-h1':'Noticias y guías del IRS',
+    'page-hero-p':'Las normas cambian constantemente. Aquí se las explicamos en español claro — sin tecnicismos, sin letra chica.',
+    /* ── FILTROS ── */
+    'f-all':'Todos','f-personal':'Impuestos personales','f-llc':'Negocios y LLC',
+    'f-nomina':'Nómina','f-fechas':'Fechas límite','f-irs':'Cambios del IRS',
+    'sort-desc':'Más recientes primero','sort-asc':'Más antiguos primero',
+    /* ── CARDS ── */
+    'read-time':'Tiempo de lectura','read-more':'Leer más →',
+    'm-cta':'¿Tiene dudas sobre cómo esto afecta su negocio? La primera consulta es gratuita.',
+    'cta-wa':'Consultar por WhatsApp →',
+    /* ── SUSCRIPCIÓN ── */
+    'sub-h2':'No se pierda ningún cambio del IRS',
+    'sub-p':'Cuando haya una fecha límite cerca o un cambio importante que afecte a los pequeños negocios, le avisamos directamente — sin spam, sin correos interminables.',
+    'sub-btn':'Recibir avisos por WhatsApp →',
+    /* ── DISCLAIMER ── */
+    'disclaimer':'Los artículos de este blog son informativos y no constituyen asesoría fiscal o legal personalizada. Cada situación es única — consulte con un profesional antes de tomar decisiones.',
+    /* ── CTA FINAL ── */
+    'cta-h2':'La primera consulta es completamente gratuita',
+    'cta-p':'Sin compromiso. Sin letra chica. Solo una conversación honesta sobre su negocio y cómo podemos ayudarle.',
+    'cta-btn1':'Solicitar consulta','cta-btn2':'Escribir por WhatsApp',
+    /* ── FOOTER ── */
+    'footer-tagline':'Contadora para pequeños negocios latinos en Orlando, Florida. Atendemos en español.',
+    'footer-nav':'Navegación','footer-serv':'Servicios','footer-contact':'Contacto',
+    's1-title':'Bookkeeping Mensual','s2-title':'Declaración de Impuestos',
+    's3-title':'Contabilidad LLC / Corp','s4-title':'Nómina (Payroll)',
+    'footer-hours':'Lun–Vie: 9am–6pm · Sáb y Dom: Cerrado',
+    'footer-copy':'Todos los derechos reservados. Los servicios ofrecidos no constituyen asesoría legal. Consulte a un profesional certificado para su situación específica.',
+    'footer-design':'Diseño web profesional'
+  },
+  en:{
+    /* ── NAV ── */
+    'nav-inicio':'Home','nav-servicios':'Services','nav-sobre':'About','nav-calculadora':'Calculator','nav-salestax':'Sales Tax','nav-blog':'Blog',
+    'nav-contacto':'Contact','nav-cta':'Free Consultation','nav-wa-full':'Message on WhatsApp',
+    /* ── BREADCRUMB ── */
+    'breadcrumb-home':'Home','breadcrumb-blog':'Blog',
+    /* ── PAGE HERO ── */
+    'page-eyebrow':'Stay informed',
+    'page-h1':'IRS news and guides',
+    'page-hero-p':'The rules change constantly. Here we explain them in plain language — no jargon, no fine print. Articles are currently available in Spanish.',
+    /* ── FILTROS ── */
+    'f-all':'All','f-personal':'Personal taxes','f-llc':'Business & LLC',
+    'f-nomina':'Payroll','f-fechas':'Deadlines','f-irs':'IRS changes',
+    'sort-desc':'Newest first','sort-asc':'Oldest first',
+    /* ── CARDS ── */
+    'read-time':'Reading time','read-more':'Read more →',
+    'm-cta':'Wondering how this affects your business? The first consultation is free.',
+    'cta-wa':'Contact via WhatsApp →',
+    /* ── SUSCRIPCIÓN ── */
+    'sub-h2':'Never miss an IRS change',
+    'sub-p':'When a deadline is coming up or an important change affects small businesses, we let you know directly — no spam, no endless emails.',
+    'sub-btn':'Get alerts on WhatsApp →',
+    /* ── DISCLAIMER ── */
+    'disclaimer':'The articles on this blog are informational and do not constitute personalized tax or legal advice. Every situation is unique — consult a professional before making decisions.',
+    /* ── CTA FINAL ── */
+    'cta-h2':'The first consultation is completely free',
+    'cta-p':'No commitment. No fine print. Just an honest conversation about your business and how we can help.',
+    'cta-btn1':'Request consultation','cta-btn2':'Message on WhatsApp',
+    /* ── FOOTER ── */
+    'footer-tagline':'Bilingual accountant for small Latino businesses in Orlando, Florida.',
+    'footer-nav':'Navigation','footer-serv':'Services','footer-contact':'Contact',
+    's1-title':'Monthly Bookkeeping','s2-title':'Tax Filing',
+    's3-title':'LLC / Corp Accounting','s4-title':'Payroll',
+    'footer-hours':'Mon–Fri: 9am–6pm · Sat & Sun: Closed',
+    'footer-copy':'All rights reserved. Services offered do not constitute legal advice. Consult a certified professional for your specific situation.',
+    'footer-design':'Professional web design'
+  }
+};
+
+/* El almacenamiento puede estar bloqueado (incógnito, cookies desactivadas): si falla,
+   el idioma igual cambia, solo no se recuerda. Se escriben las dos claves históricas
+   para que las 6 páginas compartan la misma preferencia. */
+function rememberLang(l){ try{ localStorage.setItem('ptax-lang',l); localStorage.setItem('ptaLang',l); }catch(e){} }
+function recallLang(){ try{ return localStorage.getItem('ptax-lang') || localStorage.getItem('ptaLang'); }catch(e){ return null; } }
+
+function setLang(l){
+  rememberLang(l);
+  document.documentElement.lang=l;
+  document.body.classList.toggle('en-mode',l==='en');
+  document.querySelectorAll('[data-i18n]').forEach(e=>{
+    const k=e.getAttribute('data-i18n');
+    if(T[l][k])e.textContent=T[l][k];
+  });
+  document.getElementById('btn-es').classList.toggle('active',l==='es');
+  document.getElementById('btn-en').classList.toggle('active',l==='en');
+}
+const sl=recallLang()||'es';
+if(sl!=='es')setLang(sl);
+
+/* scroll shadow */
+const hdr=document.getElementById('site-header');
+window.addEventListener('scroll',()=>{hdr.classList.toggle('scrolled',window.scrollY>10);},{passive:true});
+
+/* burger */
+const brg=document.getElementById('burger'),mm=document.getElementById('mobile-menu');
+brg.addEventListener('click',()=>{const o=brg.classList.toggle('open');brg.setAttribute('aria-expanded',o);mm.classList.toggle('open',o);});
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{brg.classList.remove('open');mm.classList.remove('open');brg.setAttribute('aria-expanded','false');}));
+
+/* scroll reveal */
+const ro=new IntersectionObserver((es)=>{
+  es.forEach((e,i)=>{
+    if(e.isIntersecting){setTimeout(()=>e.target.classList.add('visible'),i*80);ro.unobserve(e.target);}
+  });
+},{threshold:0.12});
+document.querySelectorAll('.reveal').forEach(e=>ro.observe(e));
+
+/* footer contact gate */
+function revealFooterContact(e){
+  e.preventDefault();
+  document.getElementById('footer-gate-btn').style.display='none';
+  document.getElementById('footer-email').style.display='list-item';
+  document.getElementById('footer-phone').style.display='list-item';
+}
+
+/* ─── FILTRO POR CATEGORÍA ─── */
+const pills=document.querySelectorAll('#filter-pills .pill');
+const cards=Array.from(document.querySelectorAll('.post-card'));
+pills.forEach(p=>p.addEventListener('click',()=>{
+  pills.forEach(x=>x.classList.remove('active'));
+  p.classList.add('active');
+  const cat=p.dataset.cat;
+  cards.forEach(c=>{
+    const show=(cat==='all'||c.dataset.cat===cat);
+    if(show&&c.classList.contains('hidden-cat')){
+      c.classList.remove('hidden-cat');
+      c.classList.add('fading');
+      requestAnimationFrame(()=>requestAnimationFrame(()=>c.classList.remove('fading')));
+    }else if(!show&&!c.classList.contains('hidden-cat')){
+      c.classList.add('fading');
+      setTimeout(()=>{c.classList.add('hidden-cat');c.classList.remove('fading');},250);
+    }
+  });
+}));
+
+/* ─── ORDEN POR FECHA ─── */
+const grid=document.getElementById('blog-grid');
+function sortCards(dir){
+  const sorted=[...grid.querySelectorAll('.post-card')].sort((a,b)=>{
+    return dir==='asc'
+      ? a.dataset.date.localeCompare(b.dataset.date)
+      : b.dataset.date.localeCompare(a.dataset.date);
+  });
+  sorted.forEach(c=>grid.appendChild(c));
+}
+document.getElementById('sort-select').addEventListener('change',function(){sortCards(this.value);});
+sortCards(document.getElementById('sort-select').value);
+</script>
+</body>
+</html>
+
+

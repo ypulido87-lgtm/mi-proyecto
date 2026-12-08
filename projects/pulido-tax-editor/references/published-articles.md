@@ -8,6 +8,17 @@ Note: all 18 articles below were written and published before this skill was ins
 
 ## Existing articles
 
+### 2026-12-07
+**Title ES:** Crédito por Ingreso del Trabajo (EITC): el IRS ya publicó los montos de 2027
+**Title EN:**
+**Category:** Tax Credits
+**Primary topic:** Earned Income Tax Credit (EITC): 2027 inflation-adjusted amounts (Rev. Proc. 2026-35, IR-2026-133) vs. 2026 amounts used on returns filed in 2027; basic eligibility rules; Schedule 3-A new for tax year 2026
+**Primary keyword:** crédito por ingreso del trabajo EITC 2027
+**Main official source:** IRS Rev. Proc. 2026-35 sec. 3.06; IRS news release IR-2026-133 (Nov. 5, 2026); IRS EITC tables page; IRS Who qualifies for the EITC (reviewed Nov. 13, 2026)
+**Reason selected:** New IRS 2027 amounts published Nov. 2026; high relevance for Spanish-speaking workers before filing season; prevents tax-year confusion. Prepared by Claude at Yudit's request for Monday Dec. 7, 2026.
+**URL:** https://pulidotax.com/credito-ingreso-trabajo-eitc-2027.html
+**Status:** Published
+
 ### 2026-11-30
 **Title ES:** Formulario W-2 de sus empleados: el plazo es el 1 de febrero de 2027
 **Title EN:**
