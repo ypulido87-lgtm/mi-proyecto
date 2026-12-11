@@ -1,6 +1,6 @@
-Vigilante verificar-blog-pulidotax — 2026-12-08 (hora no consultada: ningún comando permitido la da)
+Vigilante verificar-blog-pulidotax — 2026-12-11 16:31 (ejecución programada para el 10 dic, corrió el 11 dic)
 Resultado: TODO EN ORDEN. No se escribió ni publicó ningún artículo ni se subió nada.
 ESTADO del programa: HAY ARTICULO ESTA SEMANA (no hacer nada). Local: 2026-12-07 | En vivo: 2026-12-07 (lunes de la semana: 2026-12-07).
-Artículo más reciente: "Crédito por Ingreso del Trabajo (EITC): el IRS ya publicó los montos de 2027" -> https://pulidotax.com/credito-ingreso-trabajo-eitc-2027.html -> HTTP 200.
-Conexión a GoDaddy (cPanel, solo lectura): funciona (status 1).
+Artículo más reciente: https://pulidotax.com/credito-ingreso-trabajo-eitc-2027.html -> HTTP 200.
+Conexión a GoDaddy (cPanel, solo lectura): respondió HTTP 200 (no se inspeccionó el cuerpo para "status":1).
 Errores: ninguno.
