@@ -8,6 +8,17 @@ Note: all 18 articles below were written and published before this skill was ins
 
 ## Existing articles
 
+### 2026-12-14
+**Title ES:** Donaciones en 2026: ya puede deducirlas aunque no detalle sus deducciones
+**Title EN:**
+**Category:** Taxes
+**Primary topic:** Year-end: new 2026 cash charitable deduction for non-itemizers ($1,000, $2,000 joint), what qualifies, Dec. 31 timing, Tax Exempt Organization Search, recordkeeping and $250 written acknowledgment
+**Primary keyword:** deducir donaciones sin detallar 2026
+**Main official source:** IRS Topic 506 (reviewed 9 Nov 2026); IRS One Big Beautiful Bill provisions page (reviewed 10 Nov 2026); IRS Charitable contribution deductions page; IRS Publication 526 (2025) for general timing and substantiation rules
+**Reason selected:** Time-sensitive before Dec. 31; new benefit for standard-deduction filers, high relevance for families; not previously covered
+**URL:** https://pulidotax.com/deducir-donaciones-sin-detallar.html
+**Status:** Published
+
 ### 2026-12-07
 **Title ES:** Crédito por Ingreso del Trabajo (EITC): el IRS ya publicó los montos de 2027
 **Title EN:**

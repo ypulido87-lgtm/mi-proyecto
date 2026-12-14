@@ -1,21 +1,21 @@
-Fecha y hora: 2026-12-07 09:14 — publicar_articulo.py (tarea articulo-semanal-blog-pulidotax)
+Fecha y hora: 2026-12-14 09:26 — publicar_articulo.py (tarea articulo-semanal-blog-pulidotax)
 Resultado: PUBLICADO
-Artículo: "Crédito por Ingreso del Trabajo (EITC): el IRS ya publicó los montos de 2027"
-URL: https://pulidotax.com/credito-ingreso-trabajo-eitc-2027.html (HTTP 200 en vivo; en sitemap; tarjeta en blog.html)
+Artículo: "Donaciones en 2026: ya puede deducirlas aunque no detalle sus deducciones"
+URL: https://pulidotax.com/deducir-donaciones-sin-detallar.html (HTTP 200 en vivo; en sitemap; tarjeta en blog.html)
 
 Detalle:
-  anterior: formulario-w2-plazo-1-febrero-2027
-  pagina creada: credito-ingreso-trabajo-eitc-2027.html (4 min de lectura)
-  anterior: formulario-w2-plazo-1-febrero-2027.html enlazado al nuevo
-  blog.html: tarjeta añadida (31 -> 32)
+  anterior: credito-ingreso-trabajo-eitc-2027
+  pagina creada: deducir-donaciones-sin-detallar.html (4 min de lectura)
+  anterior: credito-ingreso-trabajo-eitc-2027.html enlazado al nuevo
+  blog.html: tarjeta añadida (32 -> 33)
   blog.md: entrada añadida
   sitemap.xml: entrada añadida
   verificacion local: todo correcto
+  subido: deducir-donaciones-sin-detallar.html
   subido: credito-ingreso-trabajo-eitc-2027.html
-  subido: formulario-w2-plazo-1-febrero-2027.html
   subido: blog.html
   subido: blog.md
   subido: sitemap.xml
-  en vivo: https://pulidotax.com/credito-ingreso-trabajo-eitc-2027.html -> 200, en sitemap y en blog
+  en vivo: https://pulidotax.com/deducir-donaciones-sin-detallar.html -> 200, en sitemap y en blog
   registro del skill: entrada añadida
   registro: copia del skill instalado sincronizada

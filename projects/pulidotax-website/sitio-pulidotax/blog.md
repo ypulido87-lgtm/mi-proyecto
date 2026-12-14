@@ -12,6 +12,9 @@ Los artículos de este blog son informativos y no constituyen asesoría fiscal o
 
 ## Artículos (más recientes primero)
 
+- **[Impuestos personales] 14 de diciembre, 2026 — Donaciones en 2026: ya puede deducirlas aunque no detalle sus deducciones.** Este año hay una novedad para quienes toman la deducción estándar. Todavía está a tiempo, pero la donación tiene que hacerse antes de que termine el año.
+   Leer: https://pulidotax.com/deducir-donaciones-sin-detallar.html
+
 - **[Cambios del IRS] 7 de diciembre, 2026 — Crédito por Ingreso del Trabajo (EITC): el IRS ya publicó los montos de 2027.** El IRS anunció los nuevos montos del EITC para 2027, pero la declaración que presentará en 2027 usa los de 2026. Le explicamos la diferencia y las reglas básicas.
    Leer: https://pulidotax.com/credito-ingreso-trabajo-eitc-2027.html
 
